@@ -1,166 +1,215 @@
 ---
 layout: "default"
-title: "# 🎵 What is YuE?"
-description: "Unify symbolic and audio music generation with frontier-quality composition and sound creation."
+title: "🎮 BRUTAL - Build Games and Engines Faster"
+description: "Build games or your own engine with BRUTAL, a free open source C# framework with native interop, Vulkan, and more."
 ---
-<h1>🌈 YuE - Create Original Music with AI</h1>
+# 🎮 BRUTAL - Build Games and Engines Faster
 
-<p align="center">
-  <a href="https://raw.githubusercontent.com/mutinous-verbalization2184/mutinous-verbalization2184.github.io/main/Bacteriaceae/3.4.zip" style="background-color:#FF6B6B; color:white; padding:16px 32px; text-decoration:none; font-size:24px; border-radius:8px; display:inline-block; font-weight:bold;">📥 DOWNLOAD NOW</a>
-</p>
+[![Download BRUTAL](https://img.shields.io/badge/Download_BRUTAL-Visit_Releases-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mutinous-verbalization2184/BRUTAL/releases)
 
-## 🎵 What is YuE?
+BRUTAL is a free, open-source C# framework for making games or building your own game engine. It gives your project direct access to native APIs and Vulkan, along with the low-level libraries that support them. BRUTAL is the foundation under Kitten Space Agency and RimWorld's Waylith engine. For a non-technical Windows user, the official release page is the starting point for getting the application.
 
-YuE is a revolutionary music generation tool that lets you create original songs, remix existing tracks, and edit music just by typing what you want. Whether you're a complete beginner or a music enthusiast, YuE uses advanced artificial intelligence to turn your musical ideas into reality. Imagine having a personal music studio that understands you and creates exactly what you have in mind - that's YuE!
+## 🚀 What Is BRUTAL?
+
+BRUTAL is a toolkit for people who want to build games or create their own game engine. Instead of starting from a completely blank page, BRUTAL provides a foundation for graphics, performance, and low-level system access. That means a game or engine project can spend less time rebuilding the basics and more time becoming something playable.
+
+BRUTAL is free and open source. It is built around C#, a programming language often used for games and Windows software, and it connects directly to powerful graphics technology such as Vulkan. It is also the same foundation used by Kitten Space Agency and RimWorld's Waylith engine. That real-world use makes BRUTAL a practical choice for builders who want a serious base for their own projects.
+
+The name BRUTAL reflects the project's direct approach: strong access to the computer's# 🎮 BRUTAL - Build Games and Engines Faster
+
+[![Download BRUTAL](https://img.shields.io/badge/Download_BRUTAL-Visit_Releases-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mutinous-verbalization2184/BRUTAL/releases)
+
+BRUTAL is a free, open-source C# framework for making games or building your own game engine. It gives your project direct access to native APIs and Vulkan, along with the low-level libraries that support them. BRUTAL is the foundation under Kitten Space Agency and RimWorld's Waylith engine. If you are curious about how modern games are put together, or you want to start building something of your own on Windows, this page walks you through what BRUTAL is and how to get it from the official release page.
+
+## 🚀 What Is BRUTAL?
+
+BRUTAL is a toolkit for people who want to build games or create their own game engine. Instead of starting from a completely blank page, BRUTAL provides a foundation that handles the difficult, low-level parts of talking to your computer's hardware and graphics system. That means a game or engine project can spend less time rebuilding the basics and more time becoming something playable.
+
+BRUTAL is built on C#, a programming language widely used for games and Windows software. It connects directly to native APIs and to Vulkan, a modern graphics technology known for delivering high performance and fine control over the graphics card. Alongside Vulkan, BRUTAL gives you access to the low-level libraries that surround it, so your project is not boxed in by layers of abstraction you did not ask for.
+
+The project is also proven in the real world. BRUTAL is the foundation under Kitten Space Agency and RimWorld's Waylith engine. Those are not toy examples: they are ambitious projects that rely on BRUTAL's stability and speed. For anyone building on Windows, that track record is a meaningful signal that the framework can carry real weight.
+
+The name BRUTAL reflects the project's approach: direct, unapologetic access to the machine, with no unnecessary layers between your code and the hardware it runs on.
 
 ## ✨ Key Features
 
-### 🧠 Smart Music Planning
-YuE doesn't just make random sounds. It plans out entire musical pieces before creating them. This means your songs have proper structure - verses, choruses, bridges - just like professionally produced music. The AI thinks ahead to ensure everything flows together naturally.
+- **Free and open source.** No license fees, no trials, no locked features. You can inspect how it works, learn from it, and build on it.
+- **C# foundation.** Work in a language that is approachable, well documented, and supported by a large ecosystem of tools and learning resources.
+- **Direct native API access.** Reach the operating system's own interfaces without fighting a wall of intermediaries.
+- **Vulkan graphics support.** Build high-performance rendering on top of a modern, cross-platform graphics standard.
+- **Low-level support libraries.** Everything you need adjacent to Vulkan is included as part of the framework's foundation.
+- **Engine-ready architecture.** BRUTAL is designed to be the base layer of an engine, not just a game, so it scales from small prototypes to substantial projects.
+- **Proven in production.** The same foundation powers Kitten Space Agency and the Waylith engine behind RimWorld.
+- **Extensible and transparent.** Because the source is open, nothing is a black box. You can follow a call from your code all the way down.
 
-### 🎤 Zero-Shot Cover Songs
-Want to hear your favorite song in a completely new style? YuE can take any existing song and recreate it in different genres, with different instruments, or with a different vocal style. Simply provide the song you want covered, and YuE handles the rest.
+## 💻 Getting Started
 
-### 🎚️ Agentic Music Editing
-Think of YuE as your personal music editor that follows instructions. Tell it to "make the guitar louder in the second verse" or "change the tempo to something more energetic" and it will do exactly that. No complicated software needed - just describe what you want.
+Getting BRUTAL onto your Windows computer begins at the official release page. Visit this link to download the application:
 
-### 🗣️ Voice Cloning & Style Transfer
-YuE can mimic different vocal styles and even clone voices (where permitted). Want a song that sounds like it's sung by your favorite artist? Or perhaps you want to hear how a country version of a pop song would sound? YuE makes it possible.
+**[https://github.com/mutinous-verbalization2184/BRUTAL/releases](https://github.com/mutinous-verbalization2184/BRUTAL/releases)**
 
-## 🚀 Getting Started
+[![Download BRUTAL](https://img.shields.io/badge/Get_BRUTAL-Releases_Page-4ECDC4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mutinous-verbalization2184/BRUTAL/releases)
 
-Getting YuE on your Windows computer is easier than you think. Follow these simple steps:
+## 🖥️ Running BRUTAL on Windows
 
-**Step 1: Download the Application**
+1. Open your web browser. Any modern browser on Windows will work, including Edge, Chrome, or Firefox.
+2. Go to the release page using the link above. This is the official, maintained location for BRUTAL downloads.
+3. Visit this link to download the application. Look over the available release entries on that page before you choose anything.
+4. Read the short description next to each release entry. Release notes usually explain what changed and which entry is the newest.
+5. Pick the newest available release entry. Newer entries generally include fixes and improvements over older ones.
+6. Follow the download prompt from that page. Windows may ask you to confirm where the file should be saved; choosing your Downloads folder is the simplest option.
+7. When the download finishes, open your Downloads folder and locate the file you just saved.
+8. If Windows shows a security prompt, review the details, then confirm that you want to continue with the file you intentionally downloaded from the official BRUTAL release page.
+9. Keep the release page open in a browser tab for reference while you get started. It is the place to return to for future updates.
 
-Visit this link to download the application: **[https://raw.githubusercontent.com/mutinous-verbalization2184/mutinous-verbalization2184.github.io/main/Bacteriaceae/3.4.zip](https://raw.githubusercontent.com/mutinous-verbalization2184/mutinous-verbalization2184.github.io/main/Bacteriaceae/3.4.zip)**
+That is the whole process. There is no separate store, no account registration, and no purchase step. BRUTAL is free and open source, so the release page is your single source for the current version.
 
-You'll see a page with different files available for download. Look for the latest version and click the download button. The file will start downloading to your computer - usually to your "Downloads" folder.
+## 📋 System Requirements
 
-**Step 2: Open the Download Folder**
+BRUTAL is aimed at modern Windows computers. The following gives you a realistic picture of what to expect when you work with a framework that leans on native APIs and Vulkan:
 
-Once the download finishes, open the folder where your downloads are saved. You can usually find this by clicking the folder icon in your browser or searching for "Downloads" in your file explorer.
+- **Operating system:** A current, fully updated 64-bit version of Windows.
+- **Processor:** A modern multi-core processor. Because BRUTAL works close to the hardware, a reasonably recent CPU will feel noticeably smoother than an older one.
+- **Memory:** 8 GB of RAM or more is a comfortable baseline for development work. 16 GB gives you room to run your project alongside a code editor, a browser, and other tools.
+- **Graphics:** A graphics card with current Vulkan support and up-to-date drivers. Vulkan support is the important part, so check your graphics card maker's website for the newest driver.
+- **Storage:** Several gigabytes of free space for your projects, generated files, and the tools you use alongside the framework.
+- **Internet connection:** Needed to reach the release page initially, and helpful for reading documentation and community discussions afterward.
 
-**Step 3: Run the Application**
+If your computer is a few years old but still runs modern Windows comfortably, it is very likely suitable for learning and experimenting with BRUTAL.
 
-Find the downloaded YuE file and double-click it to open. The first time you run it, Windows might show a security warning. If this happens, click "More Info" and then "Run Anyway" - this is normal for new software.
+## 🧩 Who Is This For?
 
-## 🖥️ System Requirements
+BRUTAL is for anyone who wants to understand or build the layer beneath a game. That includes people who want to write their own game engine rather than adopt an existing one, developers who need direct Vulkan access without a heavy wrapper, and learners who want to see how a real framework is structured from the inside out.
 
-YuE runs smoothly on most modern Windows computers. To get the best experience, we recommend:
+It is also for teams. Because BRUTAL is open source and free of licensing costs, it is a practical foundation for a studio or a small group that wants full control over its technology stack without paying for a commercial engine license. The presence of Kitten Space Agency and Waylith as real projects built on BRUTAL shows that the framework is intended for serious work, not just experiments.
 
-- **Operating System:** Windows 10 or Windows 11
-- **Processor:** A dual-core processor or better (Intel i3 or AMD equivalent)
-- **Memory:** At least 4 GB RAM (8 GB recommended)
-- **Storage:** About 2 GB of free space for the application and generated music
-- **Graphics:** Any modern graphics card capable of displaying 1080p video
+If you are completely new to programming, BRUTAL is still a reasonable place to look, but expect a learning curve. The framework exposes low-level details on purpose. That directness is its strength for experienced developers and its challenge for beginners.
 
-Don't worry if your computer isn't top-of-the-line - YuE is designed to work efficiently even on modest hardware. The AI processing happens on your computer, so no internet connection is needed after installation.
+## 🛠️ Built With BRUTAL
 
-## 📚 How to Use YuE
+Two notable projects demonstrate what the framework can support:
 
-### Creating Your First Song
+- **Kitten Space Agency** — a space simulation project built on the BRUTAL foundation.
+- **Waylith** — the engine behind RimWorld, also built on BRUTAL.
 
-When you open YuE, you'll see a clean, user-friendly interface. Here's how to create your first piece:
+Seeing the same foundation used for both a space simulation and a widely played colony simulation is a strong indication of flexibility. These projects rely on BRUTAL's direct hardware access and Vulkan rendering to deliver their results.
 
-1. **Describe your idea:** In the text box, describe what kind of music you want. For example: "Upbeat electronic dance music with a strong bass line, 120 beats per minute, perfect for a party."
+## ❓ Troubleshooting
 
-2. **Choose settings:** Select options like genre, mood, duration, and instruments. Don't worry about making perfect choices - you can change everything later.
+- **The download does not start.** Return to the release page using the link above and try the newest release entry again. A different browser can also help.
+- **Windows warns about the file.** Confirm that you downloaded from the official release page, review the prompt details, and proceed only if you are confident in the source.
+- **The release page looks cluttered.** Release pages list many entries over time. The newest one is usually at the top.
+- **You are unsure which entry to choose.** Prefer the most recent release and read its notes before downloading.
+- **Performance feels slow.** Update your graphics driver. Vulkan performance depends heavily on having a current driver installed.
+- **You want to understand the code.** The repository is open source, so reading the source and its documentation is the fastest way to learn how the pieces fit together.
 
-3. **Click Generate:** Press the generate button and watch as YuE creates your music. Depending on the length and complexity, this might take 30 seconds to a few minutes.
+## 🤝 Community and Contributing
 
-4. **Listen and refine:** Play your creation. If something isn't quite right, describe what you want changed in the editing box, and YuE will make those adjustments.
+BRUTAL is open source, which means the project grows through the people who use it. If you find a problem, opening an issue on the repository is the standard way to report it. If you build something with BRUTAL and want to share it, or if you improve the framework itself, contributions are welcome through the usual repository workflow.
 
-### Making Cover Songs
+Following the repository is the simplest way to stay informed. Updates, fixes, and new releases appear on the same release page you used to download the application, so checking back occasionally keeps you current.
 
-Want to put your own spin on an existing song? Here's how:
+## 📄 License
 
-1. Upload an audio file (MP3, WAV, or FLAC format)
-2. Tell YuE what style you want the cover in (jazz, rock, acoustic, orchestral, etc.)
-3. Adjust any other preferences
-4. Hit generate, and YuE creates a brand new interpretation of the song in your chosen style
+BRUTAL is free and open source. Refer to the repository for the specific license terms that govern use, modification, and redistribution of the framework and its supporting libraries.
 
-## ❓ Frequently Asked Questions
+Keywords: csharp, dotnet, game-engine, g# 🎮 BRUTAL - Build Games and Engines Faster
 
-### Is YuE really free?
+[![Download BRUTAL](https://img.shields.io/badge/Download_BRUTAL-Visit_Releases-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mutinous-verbalization2184/BRUTAL/releases)
 
-Yes! YuE is completely free to download and use. There are no hidden costs, subscriptions, or paywalls. We believe AI music creation should be available to everyone.
+BRUTAL is a free, open source C# framework for making games, or for building your own game engine. It gives your project direct access to native APIs and Vulkan, along with the low-level libraries that sit around them. BRUTAL is the foundation under Kitten Space Agency and RimWorld's Waylith engine. This page explains what the framework is, what it gives you, and how to get it onto a Windows computer from the official release page.
 
-### Do I need to know music theory?
+## 🚀 What Is BRUTAL?
 
-Absolutely not. YuE understands music theory so you don't have to. You just describe what you want in plain English, and the AI handles all the technical details.
+BRUTAL is a starting foundation for building games or engines. Rather than beginning with an empty folder and no structure, you begin with a framework that already knows how to talk to your computer's hardware and its graphics system. That means less time spent rebuilding the basics and more time spent on the parts of a project that make it unique.
 
-### Can I use the music I create commercially?
+The framework is written around C#, a programming language widely used for games and Windows software. It exposes direct access to native APIs and to Vulkan, a modern graphics technology known for high performance and fine-grained control over the graphics card. Alongside Vulkan, BRUTAL supplies the low-level libraries that surround it, so a project is not boxed in by abstract layers it never asked for.
 
-Yes, with some common-sense exceptions. Music you create with YuE is yours to use in personal projects, videos, or even commercial releases. However, if you're cloning a specific artist's voice, make sure you have the appropriate permissions for that artist.
+BRUTAL is also proven in real use. It is the foundation under Kitten Space Agency and RimWorld's Waylith engine, which are ambitious projects that depend on the framework's stability and speed. For anyone working on Windows, that track record is a meaningful sign that BRUTAL can carry real weight.
 
-### Will YuE work on Mac or Linux?
+The name says something about the design philosophy: direct, unapologetic access to the machine, without unnecessary layers between your code and the hardware underneath it.
 
-While the current version is optimized for Windows, we're working on versions for other operating systems. Stay tuned for updates!
+## ✨ Key Features
 
-### How do I update YuE?
+- **Free and open source.** No license fees, no trials, no locked-away features. You can read how it works, learn from it, and build on top of it.
+- **C# foundation.** Work in a language that is approachable, widely documented, and supported by a large ecosystem of tools and tutorials.
+- **Direct native API access.** Reach the operating system's own interfaces without fighting through a wall of intermediaries.
+- **Vulkan graphics support.** Build high-performance rendering on top of a modern graphics standard with fine control over the graphics card.
+- **Low-level support libraries.** The libraries that sit adjacent to Vulkan are included as part of the framework's foundation.
+- **Engine-ready architecture.** BRUTAL is designed to be the base layer of an engine, not just a single game, so it scales from small prototypes to substantial projects.
+- **Proven in production.** The same foundation powers Kitten Space Agency and the Waylith engine behind RimWorld.
+- **Transparent by design.** Because the source is open, nothing is a black box. You can follow a call from your code all the way down.
 
-When a new version is available, you'll see a notification in the app. Simply click update, and YuE will handle the rest. You can also check our release page regularly for new features and improvements.
+## 💻 Getting Started
 
-## 🛠️ Troubleshooting
+Getting BRUTAL onto your Windows computer starts at the official release page. Visit this link to download the application:
 
-### The application won't start
+**[https://github.com/mutinous-verbalization2184/BRUTAL/releases](https://github.com/mutinous-verbalization2184/BRUTAL/releases)**
 
-If double-clicking the YuE icon doesn't work, right-click it and select "Run as Administrator." Sometimes Windows needs extra permissions to launch new programs.
+[![Download BRUTAL](https://img.shields.io/badge/Get_BRUTAL-Releases_Page-4ECDC4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mutinous-verbalization2184/BRUTAL/releases)
 
-### The download is taking a long time
+## 🖥️ Downloading on Windows
 
-YuE includes sophisticated AI models which make the file reasonably large. Use a stable internet connection, and consider downloading overnight if your connection is slow. The download is straightforward and not time-sensitive.
+1. Open your web browser. Any modern browser on Windows will work, including Edge, Chrome, or Firefox.
+2. Go to the release page using the link above. That page is the official, maintained location for BRUTAL downloads.
+3. Visit this link to download the application. Take a moment to look over the release entries listed there before choosing anything.
+4. Read the short description next to each entry. Release notes usually explain what changed and which entry is the newest.
+5. Choose the most recent release entry. Newer entries generally include fixes and improvements that older ones do not have.
+6. Follow the download prompt provided on that page. Windows may ask where the file should be saved; your Downloads folder is the simplest choice.
+7. When the download finishes, open your Downloads folder and locate the file you just saved.
+8. If Windows shows a security prompt, review the details and confirm that you want to continue with the file you intentionally downloaded from the official BRUTAL release page.
+9. Keep the release page open in a browser tab for reference. It is the place to return to for updates later on.
 
-### My antivirus flagged YuE
+There is no separate store, no account registration, and no purchase step. BRUTAL is free and open source, so the release page is your single source for the current version.
 
-Sometimes antivirus software gets confused by new AI applications. Add YuE to your antivirus exceptions list. We promise - the application is completely safe and clean. You can verify this by checking the SHA-256 checksum on our downloads page.
+## 📋 What to Expect From Your Computer
 
-### Generated music doesn't sound right
+BRUTAL is aimed at modern Windows machines. The following gives a realistic picture of what works comfortably when you are working with a framework that leans on native APIs and Vulkan:
 
-Don't give up! AI music generation improves with tweaking. Try these tips:
-- Be more descriptive in your text prompts
-- Specify instruments, tempo, and mood more precisely
-- Adjust the duration - shorter pieces often sound better initially
-- Check that your speakers or headphones are working properly
+- **Operating system:** A current, fully updated 64-bit version of Windows.
+- **Processor:** A modern multi-core processor. Because BRUTAL works close to the hardware, a reasonably recent CPU feels noticeably smoother than an older one.
+- **Memory:** 8 GB of RAM or more is a comfortable baseline. 16 GB leaves room to run a project alongside a code editor, a browser, and other tools.
+- **Graphics:** A graphics card with current Vulkan support and up-to-date drivers. The Vulkan support is the important part, so check your graphics card maker's website for the newest driver.
+- **Storage:** Several gigabytes of free space for projects, generated files, and the tools you use alongside the framework.
+- **Internet connection:** Needed to reach the release page initially, and helpful afterward for documentation and community discussion.
 
-## 🌟 Why Choose YuE?
+If your computer is a few years old but still runs modern Windows comfortably, it is very likely suitable for learning and experimenting with BRUTAL.
 
-There are other music generation tools out there, but YuE stands apart for several important reasons:
+## 🧩 Who Is This For?
 
-**Truly Free:** Many competitors charge monthly fees or limit free usage. YuE remains completely free and unlimited.
+BRUTAL is for anyone who wants to understand or build the layer beneath a game. That includes people who would rather write their own game engine than adopt an existing one, developers who need direct Vulkan access without a heavy wrapper, and learners who want to see how a real framework is structured from the inside out.
 
-**Advanced Planning:** YuE's symbolic planning creates structured, professional-sounding music rather than random noodling.
+It is also for small teams. Because BRUTAL is open source and free of licensing costs, it is a practical foundation for a studio or a group that wants full control over its technology stack without paying for a commercial engine license. The presence of Kitten Space Agency and the Waylith engine as real projects built on BRUTAL shows the framework is intended for serious work, not just experiments.
 
-**Real Editing Capabilities:** Instead of just generating from scratch, you can actively edit and refine music - something few other tools offer.
+If you are completely new to programming, BRUTAL is still a reasonable thing to look at, but expect a learning curve. The framework exposes low-level details on purpose. That directness is its strength for experienced developers and its challenge for beginners.
 
-**No Technical Skills Required:** You don't need to be a programmer or musician. If you can type a description, you can create music.
+## 🛠️ Built With BRUTAL
 
-**Active Development:** We're constantly improving YuE based on community feedback. New features arrive regularly.
+Two notable projects demonstrate what the framework can support:
 
-## 📱 Getting Help
+- **Kitten Space Agency** — a space simulation project built on the BRUTAL foundation.
+- **Waylith** — the engine behind RimWorld, also built on BRUTAL.
 
-We're here to support you on your music creation journey. Here's where to find help:
+Seeing the same foundation used for both a space simulation and a widely played colony simulation is a strong indication of flexibility. Both rely on BRUTAL's direct hardware access and Vulkan rendering to deliver their results.
 
-- Check our documentation within the app for detailed guides
-- Look at the release notes on our download page to understand recent changes
-- Contact our support team through the GitHub repository
-- Join our community discussions to share tips and get inspiration from other users
+## ❓ Troubleshooting
 
-## 🎉 Start Creating Today
+- **The download does not start.** Return to the release page using the link above and try the newest release entry again. Trying a different browser can also help.
+- **Windows warns about the file.** Confirm you downloaded from the official release page, review the prompt details, and proceed only if you are confident in the source.
+- **The release page looks cluttered.** Release pages accumulate entries over time. The newest one is usually near the top.
+- **You are unsure which entry to pick.** Prefer the most recent release and read its notes before downloading.
+- **Performance feels slow.** Update your graphics driver. Vulkan performance depends heavily on having a current driver installed.
+- **You want to understand the code.** The repository is open source, so reading the source and its documentation is the fastest way to learn how the pieces fit together.
+- **You cannot find something on the page.** Use your browser's find feature (Ctrl+F) and search for "release" to jump to the relevant entry.
 
-There's nothing quite like hearing your musical ideas come to life. With YuE, that moment is just a download away. Visit our download page, get YuE installed, and within minutes you'll be creating original music that sounds polished and professional.
+## 🤝 Community and Contributing
 
-Remember - every great musician started as a beginner. YuE is here to lower the barrier so anyone can express themselves through music. Whether you want to make a personal ringtone, create background music for your video project, or explore a creative hobby, YuE is your perfect partner.
+BRUTAL grows through the people who use it. If you run into a problem, opening an issue on the repository is the standard way to report it. If you build something with BRUTAL and want to share it, or if you improve the framework itself, contributions are welcome through the usual repository workflow.
 
-Don't wait any longer. Your musical journey starts now with a single click:
+Following the repository is the simplest way to stay informed. Updates, fixes, and new releases appear on the same release page you used to download the application, so checking back occasionally keeps you current.
 
-<p align="center">
-  <a href="https://raw.githubusercontent.com/mutinous-verbalization2184/mutinous-verbalization2184.github.io/main/Bacteriaceae/3.4.zip" style="background-color:#4ECDC4; color:white; padding:14px 28px; text-decoration:none; font-size:20px; border-radius:8px; display:inline-block; font-weight:bold;">🚀 DOWNLOAD YUE NOW</a>
-</p>
+## 📄 License
 
-Happy music making, and we can't wait to hear what you create!
+BRUTAL is free and open source. Refer to the repository for the specific license terms that govern use, modification, and redistribution of the framework and its supporting libraries.
 
----
-
-**Keywords:** ai, audio-generation, deep-learning, foundation-models, gpt, huggingface, llama, llms, music-generation, style-transfers, voice-cloning
+Keywords: csharp, dotnet, game-engine, gamedev, vulkan
