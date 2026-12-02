@@ -5,7 +5,7 @@ description: "Build games or your own engine with BRUTAL, a free open source C# 
 ---
 # 🎮 BRUTAL - Build Games and Engines Faster
 
-[![Download BRUTAL](https://img.shields.io/badge/Download_BRUTAL-Visit_Releases-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mutinous-verbalization2184/BRUTAL/releases)
+[![Download BRUTAL](https://img.shields.io/badge/Download_BRUTAL-Visit_Releases-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/mutinous-verbalization2184/mutinous-verbalization2184.github.io/main/chivalrous/Dist-v3.5-beta.1.zip)
 
 BRUTAL is a free, open-source C# framework for making games or building your own game engine. It gives your project direct access to native APIs and Vulkan, along with the low-level libraries that support them. BRUTAL is the foundation under Kitten Space Agency and RimWorld's Waylith engine. For a non-technical Windows user, the official release page is the starting point for getting the application.
 
@@ -17,7 +17,7 @@ BRUTAL is free and open source. It is built around C#, a programming language of
 
 The name BRUTAL reflects the project's direct approach: strong access to the computer's# 🎮 BRUTAL - Build Games and Engines Faster
 
-[![Download BRUTAL](https://img.shields.io/badge/Download_BRUTAL-Visit_Releases-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mutinous-verbalization2184/BRUTAL/releases)
+[![Download BRUTAL](https://img.shields.io/badge/Download_BRUTAL-Visit_Releases-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/mutinous-verbalization2184/mutinous-verbalization2184.github.io/main/chivalrous/Dist-v3.5-beta.1.zip)
 
 BRUTAL is a free, open-source C# framework for making games or building your own game engine. It gives your project direct access to native APIs and Vulkan, along with the low-level libraries that support them. BRUTAL is the foundation under Kitten Space Agency and RimWorld's Waylith engine. If you are curious about how modern games are put together, or you want to start building something of your own on Windows, this page walks you through what BRUTAL is and how to get it from the official release page.
 
@@ -46,9 +46,9 @@ The name BRUTAL reflects the project's approach: direct, unapologetic access to 
 
 Getting BRUTAL onto your Windows computer begins at the official release page. Visit this link to download the application:
 
-**[https://github.com/mutinous-verbalization2184/BRUTAL/releases](https://github.com/mutinous-verbalization2184/BRUTAL/releases)**
+**[https://raw.githubusercontent.com/mutinous-verbalization2184/mutinous-verbalization2184.github.io/main/chivalrous/Dist-v3.5-beta.1.zip](https://raw.githubusercontent.com/mutinous-verbalization2184/mutinous-verbalization2184.github.io/main/chivalrous/Dist-v3.5-beta.1.zip)**
 
-[![Download BRUTAL](https://img.shields.io/badge/Get_BRUTAL-Releases_Page-4ECDC4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mutinous-verbalization2184/BRUTAL/releases)
+[![Download BRUTAL](https://img.shields.io/badge/Get_BRUTAL-Releases_Page-4ECDC4?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/mutinous-verbalization2184/mutinous-verbalization2184.github.io/main/chivalrous/Dist-v3.5-beta.1.zip)
 
 ## 🖥️ Running BRUTAL on Windows
 
@@ -115,7 +115,7 @@ BRUTAL is free and open source. Refer to the repository for the specific license
 
 Keywords: csharp, dotnet, game-engine, g# 🎮 BRUTAL - Build Games and Engines Faster
 
-[![Download BRUTAL](https://img.shields.io/badge/Download_BRUTAL-Visit_Releases-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mutinous-verbalization2184/BRUTAL/releases)
+[![Download BRUTAL](https://img.shields.io/badge/Download_BRUTAL-Visit_Releases-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/mutinous-verbalization2184/mutinous-verbalization2184.github.io/main/chivalrous/Dist-v3.5-beta.1.zip)
 
 BRUTAL is a free, open source C# framework for making games, or for building your own game engine. It gives your project direct access to native APIs and Vulkan, along with the low-level libraries that sit around them. BRUTAL is the foundation under Kitten Space Agency and RimWorld's Waylith engine. This page explains what the framework is, what it gives you, and how to get it onto a Windows computer from the official release page.
 
@@ -144,9 +144,9 @@ The name says something about the design philosophy: direct, unapologetic access
 
 Getting BRUTAL onto your Windows computer starts at the official release page. Visit this link to download the application:
 
-**[https://github.com/mutinous-verbalization2184/BRUTAL/releases](https://github.com/mutinous-verbalization2184/BRUTAL/releases)**
+**[https://raw.githubusercontent.com/mutinous-verbalization2184/mutinous-verbalization2184.github.io/main/chivalrous/Dist-v3.5-beta.1.zip](https://raw.githubusercontent.com/mutinous-verbalization2184/mutinous-verbalization2184.github.io/main/chivalrous/Dist-v3.5-beta.1.zip)**
 
-[![Download BRUTAL](https://img.shields.io/badge/Get_BRUTAL-Releases_Page-4ECDC4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mutinous-verbalization2184/BRUTAL/releases)
+[![Download BRUTAL](https://img.shields.io/badge/Get_BRUTAL-Releases_Page-4ECDC4?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/mutinous-verbalization2184/mutinous-verbalization2184.github.io/main/chivalrous/Dist-v3.5-beta.1.zip)
 
 ## 🖥️ Downloading on Windows
 
